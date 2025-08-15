@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jogo da Memória – Skate & Grafite</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Jogo da Memória</h1>
+    <p class="subtitle">Skate • Spray • Grafite</p>
+    <div class="hud">
+      <div>Jogadas: <span id="moves">0</span></div>
+      <div>Tempo: <span id="time">00:00</span></div>
+      <button id="restart" aria-label="Reiniciar">Reiniciar</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="grid" id="grid" aria-label="Tabuleiro do Jogo"></div>
+  </main>
+
+  <dialog id="winDialog">
+    <h2>Mandou bem! ✨</h2>
+    <p>Você encontrou todos os pares.</p>
+    <p><strong>Jogadas:</strong> <span id="finalMoves"></span> • <strong>Tempo:</strong> <span id="finalTime"></span></p>
+    <button id="playAgain">Jogar de novo</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
